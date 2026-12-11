@@ -7,3 +7,7 @@
 - Added a "How to run" section to the README
 - Updated the contributors section
 - created the CHANGELOG.md file
+
+## v1.0.1
+- added final revision proposal and flowchart
+- improved the app to support seamless integration and the canteen customers
